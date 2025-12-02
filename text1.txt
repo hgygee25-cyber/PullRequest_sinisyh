@@ -1,0 +1,6 @@
+import sys
+
+def maxprofit_bruteforce(prices):
+max_price = -sys.maximum
+for i, price in enumerate(prices):
+......
